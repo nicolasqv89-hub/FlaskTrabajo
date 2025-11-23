@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 1</title>
+    <style>
+        body {
+            background-color: #0A62D0;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 40px;
+            color: white;
+        }
+
+        form {
+            background-color: #13317D;
+            padding: 20px;
+            width: 300px;
+            margin: auto;
+            border-radius: 15px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        button {
+            padding: 10px 30px;
+            background-color: #00A4F5;
+            border: none;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Ejercicio 1</h1>
+
+    <form method="POST">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="number" name="edad" placeholder="Edad" required>
+        <input type="number" name="cantidad" placeholder="Cantidad de tarros" required>
+        <button type="submit">Calcular</button>
+    </form>
+
+    {% if resultado %}
+        <h2>Resultados</h2>
+        <p>Nombre: {{ nombre }}</p>
+        <p>Total sin descuento: ${{ total_bruto }}</p>
+        <p>Total final a pagar: ${{ total_final }}</p>
+    {% endif %}
+
+</body>
+</html>
